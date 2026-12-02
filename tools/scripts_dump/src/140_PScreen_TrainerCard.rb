@@ -64,14 +64,14 @@ class PokemonTrainerCardScene
        [starttime,302,256,1,baseColor,shadowColor]
     ]
     pbDrawTextPositions(overlay,textPositions)
-    x=72
+    x=24
     region=pbGetCurrentRegion(0) # Get the current region
     imagePositions=[]
     for i in 0...8
       if $Trainer.badges[i+region*8]
-        imagePositions.push(["Graphics/Pictures/badges",x,310,i*32,region*32,32,32])
+        imagePositions.push(["Graphics/Pictures/badges",x,302,i*44,region*44,44,44])
       end
-      x+=48
+      x+=60
     end
     pbDrawImagePositions(overlay,imagePositions)
   end
