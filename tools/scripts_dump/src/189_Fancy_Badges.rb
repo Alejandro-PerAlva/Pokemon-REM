@@ -4,7 +4,14 @@
 #===============================================================================                           
 # Names for your gym badges
 FANCY_BADGE_NAMES = [
-    "Medalla Colmena",
+    "Medalla Códice",
+    "Medalla Marea",
+    "Medalla Forja",
+    "Medalla Ímpetu",
+    "Medalla Berilo",
+    "Medalla Fronda",
+    "Medalla Escarcha",
+    "Medalla Flama",
 ]
 
 
